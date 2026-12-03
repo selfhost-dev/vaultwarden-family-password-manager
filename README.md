@@ -21,5 +21,17 @@ This repository contains the documentation and setup checklist for deploying Vau
 * Export size: 1,478 bytes.
 * Items after import: 5 (2 from Family org + 3 from personal vault).
 
+* ## Results Table
+
+| Test | Result | Time |
+| :--- | :--- | :--- |
+| Phone to Extension Sync | Success | 14.8s, 15.2s, 14.5s |
+| Restricted Account Access | Success | N/A |
+| 2FA Login (all devices) | Success | N/A |
+| Restore Test | 5 items restored | N/A |
+
+## Vaultwarden Address
+https://vaultwarden-mdwimmnrksgnthjao96nyv4d.91.99.114.198.nip.swatantra.cloud
+
 ## Built by
 Himanshu Rathod
